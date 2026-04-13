@@ -1,0 +1,116 @@
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Poppins', sans-serif;
+}
+
+/* Body Background Gradient */
+body {
+  height: 100vh;
+  background: linear-gradient(135deg, #667eea, #764ba2);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* Main Container */
+.container {
+  background: white;
+  padding: 30px;
+  border-radius: 15px;
+  width: 350px;
+  box-shadow: 0px 10px 30px rgba(0,0,0,0.2);
+  text-align: center;
+}
+
+/* Heading */
+h1 {
+  margin-bottom: 20px;
+  color: #333;
+}
+
+/* Input Fields */
+input {
+  width: 100%;
+  padding: 12px;
+  margin: 10px 0;
+  border: none;
+  border-radius: 8px;
+  background: #f1f1f1;
+  font-size: 14px;
+}
+
+/* Buttons Base */
+button {
+  width: 100%;
+  padding: 12px;
+  margin-top: 10px;
+  border: none;
+  border-radius: 8px;
+  font-size: 15px;
+  color: white;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+/* Register Button */
+.register-btn {
+  background: linear-gradient(45deg, #ff7e5f, #ff9966);
+}
+
+.register-btn:hover {
+  transform: scale(1.05);
+}
+
+/* Login Button */
+.login-btn {
+  background: linear-gradient(45deg, #36d1dc, #5b86e5);
+}
+
+.login-btn:hover {
+  transform: scale(1.05);
+}
+
+/* Delete Button */
+.delete-btn {
+  background: linear-gradient(45deg, #ff4e50, #f00000);
+}
+
+.delete-btn:hover {
+  transform: scale(1.05);
+}
+
+/* Student List */
+ul {
+  list-style: none;
+  margin-top: 20px;
+}
+
+li {
+  background: linear-gradient(45deg, #43e97b, #38f9d7);
+  margin: 8px 0;
+  padding: 10px;
+  border-radius: 8px;
+  color: #333;
+  font-weight: bold;
+}
+
+/* Dashboard Box */
+.dashboard {
+  background: linear-gradient(135deg, #f6d365, #fda085);
+  padding: 20px;
+  border-radius: 12px;
+  margin-top: 20px;
+  color: #333;
+}
+
+/* Links */
+a {
+  display: block;
+  margin-top: 10px;
+  color: #5b86e5;
+  text-decoration: none;
+  font-weight: bold;
+}
